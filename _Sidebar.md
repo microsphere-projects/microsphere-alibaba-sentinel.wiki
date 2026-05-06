@@ -2,6 +2,7 @@
 
 **sentinel-commons**
 
+- [AbstractSentinelPlugin](io-microsphere-sentinel-common-AbstractSentinelPlugin)
 - [SentinelContext](io-microsphere-sentinel-common-SentinelContext)
 - [SentinelOperations](io-microsphere-sentinel-common-SentinelOperations)
 - [SentinelPlugin](io-microsphere-sentinel-common-SentinelPlugin)

@@ -15,6 +15,7 @@ Welcome to the **microsphere-sentinel** wiki! This documentation is auto-generat
 
 **`io.microsphere.sentinel.common`**
 
+- 📦 [AbstractSentinelPlugin](io-microsphere-sentinel-common-AbstractSentinelPlugin) - Class - Since 1.0.0
 - 📦 [SentinelContext](io-microsphere-sentinel-common-SentinelContext) - Class - Since 1.0.0
 - 🔌 [SentinelOperations](io-microsphere-sentinel-common-SentinelOperations) - Interface - Since 1.0.0
 - 🔌 [SentinelPlugin](io-microsphere-sentinel-common-SentinelPlugin) - Interface - Since 1.0.0
