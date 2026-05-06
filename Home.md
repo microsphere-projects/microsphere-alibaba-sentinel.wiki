@@ -20,6 +20,7 @@ Welcome to the **microsphere-sentinel** wiki! This documentation is auto-generat
 - 🔌 [SentinelOperations](io-microsphere-sentinel-common-SentinelOperations) - Interface - Since 1.0.0
 - 🔌 [SentinelPlugin](io-microsphere-sentinel-common-SentinelPlugin) - Interface - Since 1.0.0
 - 📦 [SentinelTemplate](io-microsphere-sentinel-common-SentinelTemplate) - Class - Since 1.0.0
+- 📦 [SimpleSentinelPlugin](io-microsphere-sentinel-common-SimpleSentinelPlugin) - Class - Since 1.0.0
 
 **`io.microsphere.sentinel.util`**
 

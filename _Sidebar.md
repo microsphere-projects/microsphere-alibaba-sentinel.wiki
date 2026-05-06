@@ -8,6 +8,7 @@
 - [SentinelPlugin](io-microsphere-sentinel-common-SentinelPlugin)
 - [SentinelTemplate](io-microsphere-sentinel-common-SentinelTemplate)
 - [SentinelUtils](io-microsphere-sentinel-util-SentinelUtils)
+- [SimpleSentinelPlugin](io-microsphere-sentinel-common-SimpleSentinelPlugin)
 
 **sentinel-spring**
 

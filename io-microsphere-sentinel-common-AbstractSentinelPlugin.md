@@ -59,6 +59,9 @@ import io.microsphere.sentinel.common.AbstractSentinelPlugin;
 
 | Method | Description |
 |--------|-------------|
+| `enable` | Enable this `SentinelPlugin` |
+| `disable` | Disable this `SentinelPlugin` |
+| `isEnabled` |  |
 | `getName` |  |
 | `getContextName` |  |
 | `getOrigin` |  |
