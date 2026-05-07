@@ -1,6 +1,6 @@
-# microsphere-sentinel - API Documentation
+# Microsphere Alibaba Sentinel - API Documentation
 
-Welcome to the **microsphere-sentinel** wiki! This documentation is auto-generated from the project source code and provides detailed information about each Java component.
+Welcome to the **Microsphere Alibaba Sentinel** wiki! This documentation is auto-generated from the project source code and provides detailed information about each Java component.
 
 ## Project Information
 
