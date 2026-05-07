@@ -26,12 +26,6 @@ Welcome to the **microsphere-sentinel** wiki! This documentation is auto-generat
 
 - 📦 [SentinelUtils](io-microsphere-sentinel-util-SentinelUtils) - Class - Since 1.0.0
 
-### microsphere-sentinel-spring
-
-**`io.microsphere.sentinel.spring.redis`**
-
-- 📦 [SentinelRedisCommandInterceptor](io-microsphere-sentinel-spring-redis-SentinelRedisCommandInterceptor) - Class - Since 1.0.0
-
 ### microsphere-sentinel-spring-boot
 
 **`io.microsphere.sentinel.spring.boot.autoconfigure`**

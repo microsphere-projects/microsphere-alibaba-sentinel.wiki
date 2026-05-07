@@ -10,10 +10,6 @@
 - [SentinelUtils](io-microsphere-sentinel-util-SentinelUtils)
 - [SimpleSentinelPlugin](io-microsphere-sentinel-common-SimpleSentinelPlugin)
 
-**sentinel-spring**
-
-- [SentinelRedisCommandInterceptor](io-microsphere-sentinel-spring-redis-SentinelRedisCommandInterceptor)
-
 **sentinel-spring-boot**
 
 - [ConditionalOnSentinelEnabled](io-microsphere-sentinel-spring-boot-condition-ConditionalOnSentinelEnabled)
