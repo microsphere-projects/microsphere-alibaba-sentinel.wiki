@@ -22,9 +22,13 @@ Welcome to the **Microsphere Alibaba Sentinel** wiki! This documentation is auto
 - 📦 [SentinelTemplate](io-microsphere-sentinel-common-SentinelTemplate) - Class - Since 1.0.0
 - 📦 [SimpleSentinelPlugin](io-microsphere-sentinel-common-SimpleSentinelPlugin) - Class - Since 1.0.0
 
-**`io.microsphere.sentinel.util`**
+**`io.microsphere.sentinel.common.constants`**
 
-- 📦 [SentinelUtils](io-microsphere-sentinel-util-SentinelUtils) - Class - Since 1.0.0
+- 🔌 [SentinelConstants](io-microsphere-sentinel-common-constants-SentinelConstants) - Interface - Since 1.0.0
+
+**`io.microsphere.sentinel.common.util`**
+
+- 📦 [SentinelUtils](io-microsphere-sentinel-common-util-SentinelUtils) - Class - Since 1.0.0
 
 ### microsphere-sentinel-spring-boot
 

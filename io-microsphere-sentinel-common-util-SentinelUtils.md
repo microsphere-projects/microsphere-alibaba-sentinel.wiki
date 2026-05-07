@@ -1,8 +1,8 @@
 # SentinelUtils
 
-**Type:** `Class` | **Module:** `microsphere-sentinel-commons` | **Package:** `io.microsphere.sentinel.util` | **Since:** `1.0.0`
+**Type:** `Class` | **Module:** `microsphere-sentinel-commons` | **Package:** `io.microsphere.sentinel.common.util` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-sentinel-commons/src/main/java/io/microsphere/sentinel/util/SentinelUtils.java`](https://github.com/microsphere-projects/microsphere-sentinel/blob/main/microsphere-sentinel-commons/src/main/java/io/microsphere/sentinel/util/SentinelUtils.java)
+> **Source:** [`microsphere-sentinel-commons/src/main/java/io/microsphere/sentinel/common/util/SentinelUtils.java`](https://github.com/microsphere-projects/microsphere-sentinel/blob/main/microsphere-sentinel-commons/src/main/java/io/microsphere/sentinel/common/util/SentinelUtils.java)
 
 ## Overview
 
@@ -50,7 +50,7 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.sentinel.util.SentinelUtils;
+import io.microsphere.sentinel.common.util.SentinelUtils;
 ```
 
 ## API Reference
@@ -59,7 +59,7 @@ import io.microsphere.sentinel.util.SentinelUtils;
 
 | Method | Description |
 |--------|-------------|
-| `buildResourceName` | The Flow Data ID pattern |
+| `buildResourceName` | The Resource name of the build execution method |
 | `getFlowDataId` | Get the Flow Data ID |
 | `getPluginEnabledPropertyName` | Get the Property Name of plugin enabled property : "microsphere.sentinel.${pluginName}.enabled" |
 | `isPluginEnabled` | Is the plugin enabled ? |
@@ -69,55 +69,6 @@ import io.microsphere.sentinel.util.SentinelUtils;
 | `getSentinelMetricsTaskExecutor` | Get the Sentinel Metrics Task `ScheduledExecutorService Executor` |
 
 ### Method Details
-
-#### `buildResourceName`
-
-```java
-public static String buildResourceName(Method method)
-```
-
-The Flow Data ID pattern
-/
-public static final String FLOW_DATA_ID_PATTERN = "{}-flow-rules";
-
-/**
-The default Context name pattern
-/
-public static final String DEFAULT_CONTEXT_NAME_PATTERN = "microsphere_sentinel_{}_context";
-
-/**
-The default Context name : "microsphere_sentinel_default_context"
-/
-public static final String DEFAULT_CONTEXT_NAME = "microsphere_sentinel_default_context";
-
-/**
-The default origin : ""
-/
-public static final String DEFAULT_ORIGIN = "";
-
-/**
-The Property Name Prefix of Sentinel : "microsphere.sentinel."
-/
-public static final String PROPERTY_NAME_PREFIX = "microsphere.sentinel.";
-
-private static final Map resourceTypeToLabelMapping = initResourceTypeToLabelMapping();
-
-private static volatile ScheduledExecutorService sentinelMetricsTaskExecutor;
-
-private static Map initResourceTypeToLabelMapping() {
-Field[] fields = ResourceTypeConstants.class.getFields();
-Map resourceTypeToLabelMapping = newFixedHashMap(fields.length);
-for (Field field : fields) {
-if (isStatic(field.getModifiers())) {
-Integer value = getFieldValue(null, field);
-resourceTypeToLabelMapping.put(value, field.getName());
-}
-}
-return resourceTypeToLabelMapping;
-}
-
-/**
-The Resource name of the build execution method
 
 #### `getPluginEnabledPropertyName`
 
