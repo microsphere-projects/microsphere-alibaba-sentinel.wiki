@@ -73,7 +73,7 @@ import io.microsphere.sentinel.common.SentinelContext;
 | `getAttribute` | Get the attribute value by name. |
 | `removeAttribute` | Remove the attribute by name. |
 | `removeAttributes` | Remove all attributes. |
-| `setContext` | Get the attributes. |
+| `withinContext` | Get the attributes. |
 | `getContext` | Get the current `SentinelContext` |
 | `setContext` | Set the current `SentinelContext` |
 | `removeContext` | Remove and return the current `SentinelContext` |
