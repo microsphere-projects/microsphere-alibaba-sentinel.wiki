@@ -6,7 +6,7 @@
 
 ## Overview
 
-Abstract `SentinelPlugin` class
+Abstract `SentinelPlugin Sentinel Plugin` class
 
 ### Declaration
 
@@ -59,15 +59,90 @@ import io.microsphere.sentinel.common.AbstractSentinelPlugin;
 
 | Method | Description |
 |--------|-------------|
-| `enable` | Enable this `SentinelPlugin` |
-| `disable` | Disable this `SentinelPlugin` |
-| `isEnabled` |  |
-| `setEnabled` |  |
-| `getName` |  |
-| `getContextName` |  |
-| `getOrigin` |  |
-| `getResourceType` |  |
-| `getTrafficType` |  |
+| `enable` | Enable this `SentinelPlugin Sentinel Plugin` |
+| `disable` | Disable this `SentinelPlugin Sentinel Plugin` |
+| `isEnabled` | Is this `SentinelPlugin Sentinel Plugin` enabled ? |
+| `setEnabled` | Set whether this `SentinelPlugin Sentinel Plugin` enabled or not |
+| `getName` | Get the name of this `SentinelPlugin Sentinel Plugin` |
+| `getContextName` | Get the context name of this `SentinelPlugin Sentinel Plugin` |
+| `getOrigin` | Get the origin of this `SentinelPlugin Sentinel Plugin` |
+| `getResourceType` | Get the resource type of this `SentinelPlugin Sentinel Plugin` |
+| `getTrafficType` | Get the traffic type of this `SentinelPlugin Sentinel Plugin` |
+| `isAutoInstalled` | Is auto installed this `SentinelPlugin Sentinel Plugin`? |
+
+### Method Details
+
+#### `disable`
+
+```java
+public void disable()
+```
+
+Disable this `SentinelPlugin Sentinel Plugin`
+
+#### `isEnabled`
+
+```java
+public boolean isEnabled()
+```
+
+Is this `SentinelPlugin Sentinel Plugin` enabled ?
+
+#### `setEnabled`
+
+```java
+public void setEnabled(boolean enabled)
+```
+
+Set whether this `SentinelPlugin Sentinel Plugin` enabled or not
+
+#### `getName`
+
+```java
+public String getName()
+```
+
+Get the name of this `SentinelPlugin Sentinel Plugin`
+
+#### `getContextName`
+
+```java
+public String getContextName()
+```
+
+Get the context name of this `SentinelPlugin Sentinel Plugin`
+
+#### `getOrigin`
+
+```java
+public String getOrigin()
+```
+
+Get the origin of this `SentinelPlugin Sentinel Plugin`
+
+#### `getResourceType`
+
+```java
+public int getResourceType()
+```
+
+Get the resource type of this `SentinelPlugin Sentinel Plugin`
+
+#### `getTrafficType`
+
+```java
+public EntryType getTrafficType()
+```
+
+Get the traffic type of this `SentinelPlugin Sentinel Plugin`
+
+#### `isAutoInstalled`
+
+```java
+public boolean isAutoInstalled()
+```
+
+Is auto installed this `SentinelPlugin Sentinel Plugin`?
 
 ## See Also
 
