@@ -66,8 +66,6 @@ import io.microsphere.sentinel.jmx.JMXSentinelPluginRepository;
 | `clear` |  |
 | `getAll` |  |
 | `getPriority` |  |
-| `newObjectName` |  |
-| `doInMBeanServer` |  |
 
 ## See Also
 
