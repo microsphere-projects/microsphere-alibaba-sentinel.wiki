@@ -7,11 +7,11 @@ Welcome to the **Microsphere Alibaba Sentinel** wiki! This documentation is auto
 - **Current Version:** `0.2.0-SNAPSHOT`
 - **Java Compatibility:** Java 17, Java 21, Java 25
 - **License:** Apache License 2.0
-- **Repository:** [microsphere-projects/microsphere-sentinel](https://github.com/microsphere-projects/microsphere-sentinel)
+- **Repository:** [microsphere-projects/microsphere-alibaba-sentinel](https://github.com/microsphere-projects/microsphere-alibaba-sentinel)
 
 ## Modules
 
-### microsphere-sentinel-commons
+### microsphere-alibaba-sentinel-commons
 
 **`io.microsphere.sentinel.common`**
 
@@ -36,7 +36,7 @@ Welcome to the **Microsphere Alibaba Sentinel** wiki! This documentation is auto
 
 - 📦 [JMXSentinelPluginRepository](io-microsphere-sentinel-jmx-JMXSentinelPluginRepository) - Class - Since 1.0.0
 
-### microsphere-sentinel-spring-boot
+### microsphere-alibaba-sentinel-spring-boot
 
 **`io.microsphere.sentinel.spring.boot.autoconfigure`**
 
@@ -48,11 +48,11 @@ Welcome to the **Microsphere Alibaba Sentinel** wiki! This documentation is auto
 
 ## Quick Links
 
-- [Getting Started](https://github.com/microsphere-projects/microsphere-sentinel#getting-started)
-- [Building from Source](https://github.com/microsphere-projects/microsphere-sentinel#building-from-source)
-- [Contributing](https://github.com/microsphere-projects/microsphere-sentinel#contributing)
+- [Getting Started](https://github.com/microsphere-projects/microsphere-alibaba-sentinel#getting-started)
+- [Building from Source](https://github.com/microsphere-projects/microsphere-alibaba-sentinel#building-from-source)
+- [Contributing](https://github.com/microsphere-projects/microsphere-alibaba-sentinel#contributing)
 - [JavaDoc](https://javadoc.io/doc/io.github.microsphere-projects)
 
 ---
 
-*This wiki is auto-generated from the source code of [microsphere-sentinel](https://github.com/microsphere-projects/microsphere-sentinel). To update, trigger the `wiki-publish` workflow.*
+*This wiki is auto-generated from the source code of [microsphere-alibaba-sentinel](https://github.com/microsphere-projects/microsphere-alibaba-sentinel). To update, trigger the `wiki-publish` workflow.*

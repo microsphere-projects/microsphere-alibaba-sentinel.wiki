@@ -1,8 +1,8 @@
 # SimpleSentinelPluginRepository
 
-**Type:** `Class` | **Module:** `microsphere-sentinel-commons` | **Package:** `io.microsphere.sentinel.common` | **Since:** `1.0.0`
+**Type:** `Class` | **Module:** `microsphere-alibaba-sentinel-commons` | **Package:** `io.microsphere.sentinel.common` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-sentinel-commons/src/main/java/io/microsphere/sentinel/common/SimpleSentinelPluginRepository.java`](https://github.com/microsphere-projects/microsphere-sentinel/blob/main/microsphere-sentinel-commons/src/main/java/io/microsphere/sentinel/common/SimpleSentinelPluginRepository.java)
+> **Source:** [`microsphere-alibaba-sentinel-commons/src/main/java/io/microsphere/sentinel/common/SimpleSentinelPluginRepository.java`](https://github.com/microsphere-projects/microsphere-alibaba-sentinel/blob/main/microsphere-alibaba-sentinel-commons/src/main/java/io/microsphere/sentinel/common/SimpleSentinelPluginRepository.java)
 
 ## Overview
 
@@ -40,12 +40,12 @@ Add the following dependency to your `pom.xml`:
 ```xml
 <dependency>
     <groupId>io.github.microsphere-projects</groupId>
-    <artifactId>microsphere-sentinel-commons</artifactId>
-    <version>${microsphere-sentinel.version}</version>
+    <artifactId>microsphere-alibaba-sentinel-commons</artifactId>
+    <version>${microsphere-alibaba-sentinel.version}</version>
 </dependency>
 ```
 
-> **Tip:** Use the BOM (`microsphere-sentinel-dependencies`) for consistent version management. See the [Getting Started](https://github.com/microsphere-projects/microsphere-sentinel#getting-started) guide.
+> **Tip:** Use the BOM (`microsphere-alibaba-sentinel-dependencies`) for consistent version management. See the [Getting Started](https://github.com/microsphere-projects/microsphere-alibaba-sentinel#getting-started) guide.
 
 ### Import
 
@@ -72,4 +72,4 @@ import io.microsphere.sentinel.common.SimpleSentinelPluginRepository;
 
 ---
 
-*This documentation was auto-generated from the source code of [microsphere-sentinel](https://github.com/microsphere-projects/microsphere-sentinel).*
+*This documentation was auto-generated from the source code of [microsphere-alibaba-sentinel](https://github.com/microsphere-projects/microsphere-alibaba-sentinel).*

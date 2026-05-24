@@ -1,8 +1,8 @@
 # SentinelAutoConfiguration
 
-**Type:** `Class` | **Module:** `microsphere-sentinel-spring-boot` | **Package:** `io.microsphere.sentinel.spring.boot.autoconfigure` | **Since:** `1.0.0`
+**Type:** `Class` | **Module:** `microsphere-alibaba-sentinel-spring-boot` | **Package:** `io.microsphere.sentinel.spring.boot.autoconfigure` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-sentinel-spring-boot/src/main/java/io/microsphere/sentinel/spring/boot/autoconfigure/SentinelAutoConfiguration.java`](https://github.com/microsphere-projects/microsphere-sentinel/blob/main/microsphere-sentinel-spring-boot/src/main/java/io/microsphere/sentinel/spring/boot/autoconfigure/SentinelAutoConfiguration.java)
+> **Source:** [`microsphere-alibaba-sentinel-spring-boot/src/main/java/io/microsphere/sentinel/spring/boot/autoconfigure/SentinelAutoConfiguration.java`](https://github.com/microsphere-projects/microsphere-alibaba-sentinel/blob/main/microsphere-alibaba-sentinel-spring-boot/src/main/java/io/microsphere/sentinel/spring/boot/autoconfigure/SentinelAutoConfiguration.java)
 
 ## Overview
 
@@ -40,12 +40,12 @@ Add the following dependency to your `pom.xml`:
 ```xml
 <dependency>
     <groupId>io.github.microsphere-projects</groupId>
-    <artifactId>microsphere-sentinel-spring-boot</artifactId>
-    <version>${microsphere-sentinel.version}</version>
+    <artifactId>microsphere-alibaba-sentinel-spring-boot</artifactId>
+    <version>${microsphere-alibaba-sentinel.version}</version>
 </dependency>
 ```
 
-> **Tip:** Use the BOM (`microsphere-sentinel-dependencies`) for consistent version management. See the [Getting Started](https://github.com/microsphere-projects/microsphere-sentinel#getting-started) guide.
+> **Tip:** Use the BOM (`microsphere-alibaba-sentinel-dependencies`) for consistent version management. See the [Getting Started](https://github.com/microsphere-projects/microsphere-alibaba-sentinel#getting-started) guide.
 
 ### Import
 
@@ -70,4 +70,4 @@ import io.microsphere.sentinel.spring.boot.autoconfigure.SentinelAutoConfigurati
 
 ---
 
-*This documentation was auto-generated from the source code of [microsphere-sentinel](https://github.com/microsphere-projects/microsphere-sentinel).*
+*This documentation was auto-generated from the source code of [microsphere-alibaba-sentinel](https://github.com/microsphere-projects/microsphere-alibaba-sentinel).*

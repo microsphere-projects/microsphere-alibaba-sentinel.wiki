@@ -1,6 +1,6 @@
 **[Home](Home)**
 
-**sentinel-commons**
+**alibaba-sentinel-commons**
 
 - [AbstractSentinelPlugin](io-microsphere-sentinel-common-AbstractSentinelPlugin)
 - [JMXSentinelPluginRepository](io-microsphere-sentinel-jmx-JMXSentinelPluginRepository)
@@ -14,7 +14,7 @@
 - [SimpleSentinelPlugin](io-microsphere-sentinel-common-SimpleSentinelPlugin)
 - [SimpleSentinelPluginRepository](io-microsphere-sentinel-common-SimpleSentinelPluginRepository)
 
-**sentinel-spring-boot**
+**alibaba-sentinel-spring-boot**
 
 - [ConditionalOnSentinelEnabled](io-microsphere-sentinel-spring-boot-condition-ConditionalOnSentinelEnabled)
 - [SentinelAutoConfiguration](io-microsphere-sentinel-spring-boot-autoconfigure-SentinelAutoConfiguration)
