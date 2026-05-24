@@ -1,17 +1,17 @@
-# SentinelPlugin
+# SimpleSentinelPluginRepository
 
-**Type:** `Interface` | **Module:** `microsphere-alibaba-sentinel-commons` | **Package:** `io.microsphere.sentinel.common` | **Since:** `1.0.0`
+**Type:** `Class` | **Module:** `microsphere-alibaba-sentinel-commons` | **Package:** `io.microsphere.alibaba.sentinel.common` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-alibaba-sentinel-commons/src/main/java/io/microsphere/sentinel/common/SentinelPlugin.java`](https://github.com/microsphere-projects/microsphere-alibaba-sentinel/blob/main/microsphere-alibaba-sentinel-commons/src/main/java/io/microsphere/sentinel/common/SentinelPlugin.java)
+> **Source:** [`microsphere-alibaba-sentinel-commons/src/main/java/io/microsphere/alibaba/sentinel/common/SimpleSentinelPluginRepository.java`](https://github.com/microsphere-projects/microsphere-alibaba-sentinel/blob/main/microsphere-alibaba-sentinel-commons/src/main/java/io/microsphere/alibaba/sentinel/common/SimpleSentinelPluginRepository.java)
 
 ## Overview
 
-The Plugin interface for Sentinel
+Simple `SentinelPluginRepository`
 
 ### Declaration
 
 ```java
-public interface SentinelPlugin
+public class SimpleSentinelPluginRepository implements SentinelPluginRepository
 ```
 
 **Author:** Mercy
@@ -50,8 +50,25 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.sentinel.common.SentinelPlugin;
+import io.microsphere.alibaba.sentinel.common.SimpleSentinelPluginRepository;
 ```
+
+## API Reference
+
+### Public Methods
+
+| Method | Description |
+|--------|-------------|
+| `isInstalled` |  |
+| `install` |  |
+| `get` |  |
+| `uninstall` |  |
+| `clear` |  |
+| `getAll` |  |
+
+## See Also
+
+- `SentinelPluginRepository`
 
 ---
 

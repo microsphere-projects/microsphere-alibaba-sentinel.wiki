@@ -1,8 +1,8 @@
 # SentinelOperations
 
-**Type:** `Interface` | **Module:** `microsphere-alibaba-sentinel-commons` | **Package:** `io.microsphere.sentinel.common` | **Since:** `1.0.0`
+**Type:** `Interface` | **Module:** `microsphere-alibaba-sentinel-commons` | **Package:** `io.microsphere.alibaba.sentinel.common` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-alibaba-sentinel-commons/src/main/java/io/microsphere/sentinel/common/SentinelOperations.java`](https://github.com/microsphere-projects/microsphere-alibaba-sentinel/blob/main/microsphere-alibaba-sentinel-commons/src/main/java/io/microsphere/sentinel/common/SentinelOperations.java)
+> **Source:** [`microsphere-alibaba-sentinel-commons/src/main/java/io/microsphere/alibaba/sentinel/common/SentinelOperations.java`](https://github.com/microsphere-projects/microsphere-alibaba-sentinel/blob/main/microsphere-alibaba-sentinel-commons/src/main/java/io/microsphere/alibaba/sentinel/common/SentinelOperations.java)
 
 ## Overview
 
@@ -72,7 +72,7 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.sentinel.common.SentinelOperations;
+import io.microsphere.alibaba.sentinel.common.SentinelOperations;
 ```
 
 ---

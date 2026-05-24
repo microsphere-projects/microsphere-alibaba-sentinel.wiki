@@ -1,8 +1,8 @@
 # SentinelAutoConfiguration
 
-**Type:** `Class` | **Module:** `microsphere-alibaba-sentinel-spring-boot` | **Package:** `io.microsphere.sentinel.spring.boot.autoconfigure` | **Since:** `1.0.0`
+**Type:** `Class` | **Module:** `microsphere-alibaba-sentinel-spring-boot` | **Package:** `io.microsphere.alibaba.sentinel.spring.boot.autoconfigure` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-alibaba-sentinel-spring-boot/src/main/java/io/microsphere/sentinel/spring/boot/autoconfigure/SentinelAutoConfiguration.java`](https://github.com/microsphere-projects/microsphere-alibaba-sentinel/blob/main/microsphere-alibaba-sentinel-spring-boot/src/main/java/io/microsphere/sentinel/spring/boot/autoconfigure/SentinelAutoConfiguration.java)
+> **Source:** [`microsphere-alibaba-sentinel-spring-boot/src/main/java/io/microsphere/alibaba/sentinel/spring/boot/autoconfigure/SentinelAutoConfiguration.java`](https://github.com/microsphere-projects/microsphere-alibaba-sentinel/blob/main/microsphere-alibaba-sentinel-spring-boot/src/main/java/io/microsphere/alibaba/sentinel/spring/boot/autoconfigure/SentinelAutoConfiguration.java)
 
 ## Overview
 
@@ -50,7 +50,7 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.sentinel.spring.boot.autoconfigure.SentinelAutoConfiguration;
+import io.microsphere.alibaba.sentinel.spring.boot.autoconfigure.SentinelAutoConfiguration;
 ```
 
 ## API Reference
