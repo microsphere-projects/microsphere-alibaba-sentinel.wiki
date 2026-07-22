@@ -3,9 +3,12 @@
 **alibaba-sentinel-commons**
 
 - [AbstractSentinelPlugin](io-microsphere-alibaba-sentinel-common-AbstractSentinelPlugin)
+- [ClusterNodeAddedEvent](io-microsphere-alibaba-sentinel-event-ClusterNodeAddedEvent)
+- [ClusterNodeAddedEventListener](io-microsphere-alibaba-sentinel-event-ClusterNodeAddedEventListener)
 - [JMXSentinelPluginRepository](io-microsphere-alibaba-sentinel-jmx-JMXSentinelPluginRepository)
 - [SentinelConstants](io-microsphere-alibaba-sentinel-common-constants-SentinelConstants)
 - [SentinelContext](io-microsphere-alibaba-sentinel-common-SentinelContext)
+- [SentinelNodeEventPublisher](io-microsphere-alibaba-sentinel-event-SentinelNodeEventPublisher)
 - [SentinelOperations](io-microsphere-alibaba-sentinel-common-SentinelOperations)
 - [SentinelPlugin](io-microsphere-alibaba-sentinel-common-SentinelPlugin)
 - [SentinelPluginRepository](io-microsphere-alibaba-sentinel-common-SentinelPluginRepository)
