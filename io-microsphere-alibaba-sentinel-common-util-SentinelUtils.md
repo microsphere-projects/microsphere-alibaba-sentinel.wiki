@@ -68,6 +68,8 @@ import io.microsphere.alibaba.sentinel.common.util.SentinelUtils;
 | `findSentinelMetricsTaskExecutor` | Find the Sentinel Metrics Task `ScheduledExecutorService Executor` from `FlowRuleManager` |
 | `getSentinelMetricsTaskExecutor` | Get the Sentinel Metrics Task `ScheduledExecutorService Executor` |
 | `resetContextMap` | Reset the `ContextUtil#resetContextMap() context map` of Sentinel |
+| `getMetricSearcher` | Get the `MetricSearcher` of Sentinel Metrics |
+| `newMetricSearcher` | Create a new `MetricSearcher` instance |
 
 ### Method Details
 
