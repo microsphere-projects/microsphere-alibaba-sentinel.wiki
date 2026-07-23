@@ -11,7 +11,7 @@ The Event Publisher of Alibaba Sentinel's `Node`
 ### Declaration
 
 ```java
-public class SentinelNodeEventPublisher implements Runnable, ProcessorSlotEntryCallback<DefaultNode>
+public class SentinelNodeEventPublisher implements ProcessorSlotEntryCallback<DefaultNode>
 ```
 
 **Author:** Mercy
@@ -63,7 +63,6 @@ import io.microsphere.alibaba.sentinel.event.SentinelNodeEventPublisher;
 | `removeEventListener` |  |
 | `onPass` |  |
 | `onBlocked` |  |
-| `run` |  |
 
 ## See Also
 
@@ -71,6 +70,9 @@ import io.microsphere.alibaba.sentinel.event.SentinelNodeEventPublisher;
 - `DefaultNode`
 - `ClusterNodeAddedEvent`
 - `ClusterNodeAddedEventListener`
+- `NodeSelectorSlot`
+- `ClusterBuilderSlot`
+- `StatisticSlot`
 
 ---
 
