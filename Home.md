@@ -28,6 +28,10 @@ Welcome to the **Microsphere Alibaba Sentinel** wiki! This documentation is auto
 
 - 🔌 [SentinelConstants](io-microsphere-alibaba-sentinel-common-constants-SentinelConstants) - Interface - Since 1.0.0
 
+**`io.microsphere.alibaba.sentinel.common.reposistory`**
+
+- 📦 [SentinelMetricsRepository](io-microsphere-alibaba-sentinel-common-reposistory-SentinelMetricsRepository) - Class - Since 1.0.0
+
 **`io.microsphere.alibaba.sentinel.common.util`**
 
 - 📦 [SentinelUtils](io-microsphere-alibaba-sentinel-common-util-SentinelUtils) - Class - Since 1.0.0
