@@ -19,7 +19,7 @@ public class StatisticSlotCallbackSpiLoaderInitFunc implements InitFunc
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.3-SNAPSHOT`
+- **Current Project Version:** `0.2.6-SNAPSHOT`
 
 ## Version Compatibility
 
