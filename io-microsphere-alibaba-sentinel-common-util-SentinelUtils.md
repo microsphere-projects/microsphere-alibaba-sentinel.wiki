@@ -89,6 +89,21 @@ public static final String getPluginEnabledPropertyName(String pluginName)
 
 Get the Property Name of plugin enabled property : "microsphere.sentinel.${pluginName}.enabled"
 
+#### `isPluginEnabled`
+
+```java
+public static final boolean isPluginEnabled(String pluginName)
+```
+
+Is the plugin enabled ?
+
+
+
+The property is read on every invocation, so changing the Java System Property at runtime
+changes the result for direct callers. A plugin that caches the value at construction time
+(for example one extending `AbstractSentinelPlugin`) will not observe later changes.
+The default is enabled when the property is absent.
+
 #### `findSentinelMetricsTaskExecutor`
 
 ```java
