@@ -27,6 +27,7 @@ The common operations for Sentinel:
      
     
     - Two-Phase Operations :
+       
        - `#begin(String, String, String) the first phase`
        - `#end(SentinelContext) the second phase`
 

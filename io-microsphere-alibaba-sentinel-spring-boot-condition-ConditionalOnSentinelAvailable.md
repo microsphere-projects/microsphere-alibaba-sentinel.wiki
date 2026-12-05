@@ -46,7 +46,7 @@ This component is tested and compatible with the following Java versions:
 
 ```java
 @Configuration
-@ConditionalOnSentinelAvailiable
+@ConditionalOnSentinelAvailable
 public class MySentinelConfiguration {
     // This configuration will only be active if Sentinel is available
 }
