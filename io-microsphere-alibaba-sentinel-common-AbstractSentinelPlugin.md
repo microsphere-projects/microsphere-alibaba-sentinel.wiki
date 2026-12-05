@@ -6,7 +6,17 @@
 
 ## Overview
 
-Abstract `SentinelPlugin Sentinel Plugin` class
+Abstract `SentinelPlugin Sentinel Plugin` class.
+
+
+
+NOTE: when `autoInstalled` is `true`, the constructor publishes
+`this` to the `SentinelPluginRepository` before the subclass
+constructor completes, so other threads may observe a partially constructed
+instance. Subclasses should keep extra state in constructor arguments, or make
+additional fields safely visible (for example `final` or `volatile`).
+Moving the auto-install out of the constructor into a factory method or an
+explicit lifecycle callback remains a possible future improvement.
 
 ### Declaration
 
