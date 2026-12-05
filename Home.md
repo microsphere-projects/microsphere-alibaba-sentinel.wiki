@@ -36,9 +36,9 @@ Welcome to the **Microsphere Alibaba Sentinel** wiki! This documentation is auto
 
 - 📦 [StatisticSlotCallbackSpiLoaderInitFunc](io-microsphere-alibaba-sentinel-common-init-StatisticSlotCallbackSpiLoaderInitFunc) - Class - Since 1.0.0
 
-**`io.microsphere.alibaba.sentinel.common.reposistory`**
+**`io.microsphere.alibaba.sentinel.common.repository`**
 
-- 📦 [SentinelMetricsRepository](io-microsphere-alibaba-sentinel-common-reposistory-SentinelMetricsRepository) - Class - Since 1.0.0
+- 📦 [SentinelMetricsRepository](io-microsphere-alibaba-sentinel-common-repository-SentinelMetricsRepository) - Class - Since 1.0.0
 
 **`io.microsphere.alibaba.sentinel.common.util`**
 

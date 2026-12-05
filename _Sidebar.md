@@ -10,7 +10,7 @@
 - [ProcessorSlotCallbackUtils](io-microsphere-alibaba-sentinel-common-util-ProcessorSlotCallbackUtils)
 - [SentinelConstants](io-microsphere-alibaba-sentinel-common-constants-SentinelConstants)
 - [SentinelContext](io-microsphere-alibaba-sentinel-common-SentinelContext)
-- [SentinelMetricsRepository](io-microsphere-alibaba-sentinel-common-reposistory-SentinelMetricsRepository)
+- [SentinelMetricsRepository](io-microsphere-alibaba-sentinel-common-repository-SentinelMetricsRepository)
 - [SentinelNodeEventPublisher](io-microsphere-alibaba-sentinel-event-SentinelNodeEventPublisher)
 - [SentinelOperations](io-microsphere-alibaba-sentinel-common-SentinelOperations)
 - [SentinelPlugin](io-microsphere-alibaba-sentinel-common-SentinelPlugin)
